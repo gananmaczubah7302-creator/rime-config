@@ -1,0 +1,10 @@
+# Rime build output
+build/
+*.userdb/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

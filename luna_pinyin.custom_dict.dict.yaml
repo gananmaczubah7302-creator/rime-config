@@ -1,0 +1,227 @@
+# 个人专业词典 — 从知识库和 maomiTFT 仓库提取
+---
+name: luna_pinyin.custom_dict
+version: "2026.06.06"
+sort: by_weight
+
+import_tables:
+  - luna_pinyin
+
+...
+
+手刃猫咪	shou ren mao mi	80
+云顶之弈	yun ding zhi yi	80
+金铲铲之战	jin chan chan zhi zhan	80
+海克斯	hai ke si	80
+羁绊	ji ban	80
+阵容	zhen rong	80
+装备推荐	zhuang bei tui jian	80
+强度表	qiang du biao	80
+一图流	yi tu liu	80
+版本环境	ban ben huan jing	80
+连胜运营	lian sheng yun ying	80
+连败	lian bai	80
+前排后排	qian pai hou pai	80
+站位逻辑	zhan wei luo ji	80
+追三	zhui san	80
+光明装	guang ming zhuang	80
+神器	shen qi	80
+纹章	wen zhang	80
+强化符文	qiang hua fu wen	80
+费	fei	80
+散件	san jian	80
+成装	cheng zhuang	80
+棋盘	qi pan	80
+备战席	bei zhan xi	80
+赛季	sai ji	80
+补丁	bu ding	80
+平衡性调整	ping heng xing tiao zheng	80
+攻略视频	gong lve shi pin	80
+阵容分享图	zhen rong fen xiang tu	80
+阿卡丽	a ka li	80
+阿狸	a li	80
+亚托克斯	ya tuo ke si	80
+伊泽瑞尔	yi ze rui er	80
+黛安娜	dai an na	80
+卡莎	ka sha	80
+金克丝	jin ke si	80
+烬	jin	80
+亚索	ya suo	80
+慎	shen	80
+格温	ge wen	80
+锐雯	rui wen	80
+永恩	yong en	80
+劫	jie	80
+佐伊	zuo yi	80
+蕾欧娜	lei ou na	80
+奥恩	ao en	80
+璐璐	lu lu	80
+米利欧	mi li ou	80
+菲奥娜	fei ao na	80
+德莱文	de lai wen	80
+拉亚斯特	la ya si te	80
+霞	xia	80
+洛	luo	80
+萨勒芬妮	sa lei fen ni	80
+波比	bo bi	80
+泰隆	tai long	80
+薇古丝	wei gu si	80
+维迦	wei jia	80
+塞拉斯	sai la si	80
+斯维因	si wei yin	80
+无尽之刃	wu jin zhi ren	80
+正义之手	zheng yi zhi shou	80
+最后的轻语	zui hou de qing yu	80
+鬼索的狂暴之刃	gui suo de kuang bao zhi ren	80
+饮血剑	yin xue jian	80
+大天使之杖	da tian shi zhi zhang	80
+朔极之矛	shuo ji zhi mao	80
+死亡之刃	si wang zhi ren	80
+海妖之怒	hai yao zhi nu	80
+纳什之牙	na shen zhi ya	80
+巨人杀手	ju ren sha shou	80
+珠光护手	zhu guang hu shou	80
+水银	shui yin	80
+夜之锋刃	ye zhi feng ren	80
+石像鬼石板甲	shi xiang gui shi ban jia	80
+日炎斗篷	ri yan dou peng	80
+狂徒铠甲	kuang tu kai jia	80
+巨龙之爪	ju long zhi zhao	80
+棘刺背心	ji ci bei xin	80
+中娅沙漏	zhong ya sha lou	80
+救赎	jiu shu	80
+疾射火炮	ji she huo pao	80
+蓝霸符	lan ba fu	80
+青龙刀	qing long dao	80
+法穿杖	fa chuan zhang	80
+羊刀	yang dao	80
+科技枪	ke ji qiang	80
+巨杀	ju sha	80
+法爆	fa bao	80
+幻灵战队	huan ling zhan dui	80
+太空律动	tai kong lv dong	80
+新星特攻队	xin xing te gong dui	80
+未来战士	wei lai zhan shi	80
+木灵族	mu ling zu	80
+堡垒卫士	bao lei wei shi	80
+重装战士	zhong zhuang zhan shi	80
+暗星	an xing	80
+灵能特工	ling neng te gong	80
+霸天机甲	ba tian ji jia	80
+挑战者	tiao zhan zhe	80
+法师	fa shi	80
+游侠	you xia	80
+诺克萨斯	nuo ke sa si	80
+艾欧尼亚	ai ou ni ya	80
+弗雷尔卓德	fu lei er zhuo de	80
+虚空	xu kong	80
+皮尔特沃夫	pi er te wo fu	80
+比尔吉沃特	bi er ji wo te	80
+知识库	zhi shi ku	80
+全景笔记	quan jing bi ji	80
+学习导师	xue xi dao shi	80
+认知偏误	ren zhi pian wu	80
+元认知	yuan ren zhi	80
+认知架构	ren zhi jia gou	80
+心智模型	xin zhi mo xing	80
+决策操作系统	jue ce cao zuo xi tong	80
+底层逻辑	di ceng luo ji	80
+知识网络	zhi shi wang luo	80
+知识沉淀	zhi shi chen dian	80
+知识管理	zhi shi guan li	80
+双链	shuang lian	80
+闪念笔记	shan nian bi ji	80
+归档	gui dang	80
+索引	suo yin	80
+模板	mu ban	80
+标签规范	biao qian gui fan	80
+frontmatter	frontmatter	80
+口播	kou bo	80
+字幕	zi mu	80
+文案	wen an	80
+口播稿	kou bo gao	80
+粗剪	cu jian	80
+配音	pei yin	80
+封面生成	feng mian sheng cheng	80
+语音转文字	yu yin zhuai wen zi	80
+剪映	jian ying	80
+音画同步	yin hua tong bu	80
+时间戳	shi jian chuo	80
+文风规范	wen feng gui fan	80
+笔风	bi feng	80
+选题	xuan ti	80
+成品复盘	cheng pin fu pan	80
+抖音	dou yin	80
+哔哩哔哩	bi li bi li	80
+小松鼠电竞	xiao song shu dian jing	80
+微信公众号	wei xin gong zhong hao	80
+小狼毫	xiao lang hao	80
+Obsidian	Obsidian	80
+ffmpeg	ffmpeg	80
+腾讯微云	teng xun wei yun	80
+阿里云	a li yun	80
+宝塔面板	bao ta mian ban	80
+GitHub	GitHub	80
+Docker	Docker	80
+SSH	SSH	80
+君主论	jun zhu lun	80
+失控	shi kong	80
+思考快与慢	si kao kuai yu man	80
+悉达多	xi da duo	80
+百年孤独	bai nian gu du	80
+纳瓦尔宝典	na wa er bao dian	80
+理想国	li xiang guo	80
+庄子	zhuang zi	80
+毛泽东选集	mao ze dong xuan ji	80
+纳什均衡	na shen jun heng	80
+荒诞主义	huang dan zhu yi	80
+存在主义	cun zai zhu yi	80
+涌现	yong xian	80
+复杂性	fu za xing	80
+系统论	xi tong lun	80
+道家	dao jia	80
+佛教	fo jiao	80
+贝叶斯	bei ye si	80
+杠杆	gang gan	80
+KOL	KOL	80
+解说	jie shuo	80
+主播	zhu bo	80
+国服	guo fu	80
+外服	wai fu	80
+王者	wang zhe	80
+版本	ban ben	80
+环境	huan jing	80
+竞技场	jing ji chang	80
+CDN	CDN	80
+WAF	WAF	80
+防火墙	fang huo qiang	80
+部署	bu shu	80
+回退	hui tui	80
+同步	tong bu	80
+缓存刷新	huan cun shua xin	80
+白名单	bai ming dan	80
+黑名单	hei ming dan	80
+法务	fa wu	80
+合伙人	he huo ren	80
+风控	feng kong	80
+售后	shou hou	80
+财务数据	cai wu shu ju	80
+律师函	lv shi han	80
+著作权	zhu zuo quan	80
+不正当竞争	bu zheng dang jing zheng	80
+授权	shou quan	80
+降维映射	jiang wei ying she	80
+摸底测试	mo di ce shi	80
+动态自适应	dong tai zi shi ying	80
+全景式	quan jing shi	80
+认知盲区	ren zhi mang qu	80
+反直觉	fan zhi jue	80
+破壁	po bi	80
+扁平化	bian ping hua	80
+暗色主题	an se zhu ti	80
+渐变	jian bian	80
+配色方案	pei se fang an	80
+圆角	yuan jiao	80
+投影效果	tou ying xiao guo	80
+动效	dong xiao	80
+关键帧	guan jian zhen	80

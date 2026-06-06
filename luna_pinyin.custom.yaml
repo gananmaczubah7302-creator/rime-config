@@ -1,0 +1,15 @@
+patch:
+  translator/dictionary: luna_pinyin.custom_dict
+  translator/enable_user_dict: true
+  translator/enable_completion: true
+  translator/enable_sentence: true
+
+  engine/translators:
+    - punct_translator
+    - script_translator
+    - table_translator@custom_phrase
+
+  custom_phrase:
+    db_class: stabledb
+    user_dict: custom_phrase
+    initial_quality: 1

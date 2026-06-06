@@ -1,0 +1,18 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.4
+  generator: "Rime::SwitcherSettings"
+  rime_version: 1.13.1
+patch:
+  schema_list:
+    - {schema: luna_pinyin}
+  menu/page_size: 9
+
+  # 翻页键改成【】（和搜狗一致）
+  key_binder:
+    bindings:
+      - {accept: bracketleft, send: Page_Up, when: paging}
+      - {accept: bracketright, send: Page_Down, when: has_menu}
+      # 保留逗号句号也能翻页
+      - {accept: comma, send: Page_Up, when: paging}
+      - {accept: period, send: Page_Down, when: has_menu}
